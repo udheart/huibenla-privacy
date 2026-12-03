@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>回本啦 · 支持</title>
+<style>
+  :root {
+    --bg: #F7F6F2;
+    --ink: #2B2B2B;
+    --muted: #6B6B6B;
+    --accent: #F5A623;
+    --line: #E4E0D6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC",
+                 "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    color: var(--muted);
+    letter-spacing: .04em;
+    margin-bottom: 28px;
+  }
+  .brand::before {
+    content: "";
+    width: 22px;
+    height: 22px;
+    border-radius: 7px;
+    background: linear-gradient(135deg, #FFD98A, #F5A623);
+    display: inline-block;
+  }
+  h1 {
+    font-size: 34px;
+    line-height: 1.3;
+    margin: 0 0 12px;
+    font-weight: 700;
+    letter-spacing: .02em;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 44px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+  }
+  h2 {
+    font-size: 19px;
+    margin: 38px 0 10px;
+    font-weight: 650;
+  }
+  h3 {
+    font-size: 16px;
+    margin: 26px 0 6px;
+    font-weight: 650;
+  }
+  p, li { font-size: 15.5px; color: #3A3A3A; }
+  ul { padding-left: 22px; margin: 10px 0; }
+  li { margin: 6px 0; }
+  .callout {
+    background: #FFFDF7;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin: 28px 0;
+  }
+  .callout strong { color: #A65B00; }
+  .contact {
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 22px 24px;
+    margin: 20px 0 8px;
+  }
+  .contact a {
+    color: #A65B00;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid #E9C98A;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+    color: var(--muted);
+  }
+  footer a { color: var(--muted); }
+  code { background: #EFEDE6; padding: 1px 6px; border-radius: 4px; font-size: .9em; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">回本啦 · BreakEven</div>
+  <h1>支持</h1>
+  <div class="meta">
+    最后更新：2026 年 12 月 3 日　·　适用于 iOS 版本 1.0 及以上
+  </div>
+
+  <div class="callout">
+    <strong>先看这里：</strong>「回本啦」是一款完全离线的单机 App，不需要账号、不联网、没有内购。绝大多数问题都能在下面的常见问题里找到答案；如果没有，请直接发邮件给我。
+  </div>
+
+  <h2>一、联系开发者</h2>
+  <div class="contact">
+    <p style="margin:0">邮箱：<a href="mailto:udheartforwhat@126.com">udheartforwhat@126.com</a></p>
+  </div>
+  <p>通常会在 1–2 个工作日内回复。为了更快定位问题，发邮件时请附上：</p>
+  <ul>
+    <li>iPhone 机型与 iOS 版本（如 iPhone 15、iOS 18.2）</li>
+    <li>「回本啦」的版本号（设置页底部可见）</li>
+    <li>问题的具体描述，以及能复现的操作步骤</li>
+    <li>如有必要，附一张截图</li>
+  </ul>
+
+  <h2>二、常见问题</h2>
+
+  <h3>1. 换手机或重装 App 后，数据还在吗？</h3>
+  <p>数据只保存在本机，不经过任何服务器，因此：</p>
+  <ul>
+    <li><strong>删除 App</strong>：数据随之被系统删除，无法恢复</li>
+    <li><strong>换新手机用「快速开始」或从 iCloud 备份恢复整机</strong>：App 数据会一并迁移过去</li>
+    <li><strong>在新手机上单独重新下载 App</strong>：不会带回旧数据</li>
+  </ul>
+  <p>建议在换机或重装前，先在「设置 → 导出 CSV」导出一份备份。</p>
+
+  <h3>2. 导出的 CSV 用 Excel 打开是乱码怎么办？</h3>
+  <p>导出的文件已包含 UTF-8 BOM，用 Microsoft Excel、WPS 直接双击打开不会乱码。若仍出现乱码，通常是打开方式的问题：</p>
+  <ul>
+    <li>在「文件」App 中长按文件 → 选择用 Excel 或 WPS 打开</li>
+    <li>用 Numbers 打开时，请在导入设置里把文本编码选为 <code>UTF-8</code></li>
+  </ul>
+
+  <h3>3. 「今天还需卖几杯」是怎么算的？</h3>
+  <p>这个数字是动态的，公式为：</p>
+  <ul>
+    <li>还需杯数 = 向上取整（ max(0, 每日固定成本 − 今日毛利) ÷ 主力单品单杯毛利 ）</li>
+    <li>今日毛利 = 各单品（销量 × 该单品单杯毛利）之和</li>
+  </ul>
+  <p>所以每卖出一杯，这个数字就会相应减少；达到 0 时显示「已回本」，继续卖的每一杯都是净赚。</p>
+
+  <h3>4. 改了售价，为什么回本杯数没有变化？</h3>
+  <p>回本杯数是按<strong>主力单品</strong>的单杯毛利计算的。如果改动的不是主力单品，回本杯数不会变化，但它会通过「今日毛利」影响整体进度。主力单品可以在「单品」页面切换。</p>
+
+  <h3>5. 为什么第二天打开，销量变成 0 了？</h3>
+  <p>销量按日期记录，跨天自动归零，不需要手动清空。历史记录不会丢失，可通过「设置 → 导出 CSV」导出查看。</p>
+
+  <h3>6. 数据会被上传或同步到云端吗？</h3>
+  <p>不会。App 没有任何网络请求，也没有账号体系，所有数据仅保存在本机应用沙盒内，开发者无法读取。详见<a href="./" style="color:#A65B00">隐私政策</a>。</p>
+
+  <h3>7. 支持哪些设备？</h3>
+  <p>需要 iOS 17 或更高版本的 iPhone，已适配深色模式与较大字体（动态字体最大档）。暂不支持 iPad。</p>
+
+  <h2>三、功能建议</h2>
+  <p>如果你希望增加某个功能，或有任何使用上的建议，欢迎发邮件到上面的地址。一个人的小项目，每条反馈我都会看。</p>
+
+  <h2>四、退款</h2>
+  <p>App Store 的购买与退款由 Apple 处理，开发者无法直接操作。如需退款，请访问 <a href="https://reportaproblem.apple.com" style="color:#A65B00">reportaproblem.apple.com</a> 提交申请。</p>
+
+  <footer>
+    开发者：郭浩毅　·　<a href="./">隐私政策</a>　·　本页面适用于 iOS 版本 1.0 及以上。
+  </footer>
+</main>
+</body>
+</html>
